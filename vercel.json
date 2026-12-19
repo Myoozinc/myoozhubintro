@@ -1,0 +1,22 @@
+{
+  "cleanUrls": true,
+  "redirects": [
+    { "source": "/labs", "destination": "/labs/", "permanent": true },
+    { "source": "/university", "destination": "/university/", "permanent": true },
+    { "source": "/editorial", "destination": "/editorial/", "permanent": true },
+    { "source": "/visualstudio", "destination": "/visualstudio/", "permanent": true },
+    { "source": "/label", "destination": "/label/", "permanent": true }
+  ],
+  "rewrites": [
+    { "source": "/labs/", "destination": "https://myoozlabs.vercel.app/" },
+    { "source": "/labs/:path*", "destination": "https://myoozlabs.vercel.app/:path*" },
+    { "source": "/university/", "destination": "https://myoozu.vercel.app/" },
+    { "source": "/university/:path*", "destination": "https://myoozu.vercel.app/:path*" },
+    { "source": "/editorial/", "destination": "https://myoozinceditorial.vercel.app/" },
+    { "source": "/editorial/:path*", "destination": "https://myoozinceditorial.vercel.app/:path*" },
+    { "source": "/visualstudio/", "destination": "https://visualstudio-seven.vercel.app/" },
+    { "source": "/visualstudio/:path*", "destination": "https://visualstudio-seven.vercel.app/:path*" },
+    { "source": "/label/", "destination": "https://recordlabel-myoozinc-gmailcoms-projects.vercel.app/" },
+    { "source": "/label/:path*", "destination": "https://recordlabel-myoozinc-gmailcoms-projects.vercel.app/:path*" }
+  ]
+}
